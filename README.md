@@ -17,6 +17,10 @@ Zen mode includes a quiet generative soundscape (Off / Whisper / Soft) and optio
 ![Zen target glide](screenshots/zen-glide-framed.png)
 ![Particle field](screenshots/particle-field-framed.png)
 
+## Video
+
+`particle-zen-demo.mp4` — Zen mode running on a Charm render, landscape, with sound.
+
 ## Run it
 
-Open `index.html` — it's a single self-contained file, designed for the Charm's 480×480 screen. Ask your Muse to install it from this repo.
+Open `index.html` — it's a single self-contained file, designed for the Charm's 480×480 screen. Ask your Muse to install it from this repo. Key instructions for agents are in `AGENTS.md`.
