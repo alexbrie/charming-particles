@@ -1,4 +1,4 @@
-# Muse Charm Particle Zen
+# Charming Particles
 
 A particle simulator for the Muse Charm, with a Zen breathing mode.
 

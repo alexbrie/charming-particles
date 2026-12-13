@@ -1,4 +1,4 @@
-# AGENTS.md — Muse Charm Particle Zen
+# AGENTS.md — Charming Particles
 
 Key instructions for AI agents installing or modifying this app.
 
