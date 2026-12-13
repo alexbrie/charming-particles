@@ -20,6 +20,7 @@ Zen mode includes a quiet generative soundscape (Off / Whisper / Soft) and optio
 ## Video
 
 `particle-zen-demo.mp4` — Zen mode running on a Charm render, landscape, with sound.
+`particle-field-demo.mp4` — the regular particle field mode, two touches swirling.
 
 ## Run it
 
